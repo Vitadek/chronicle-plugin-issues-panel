@@ -2,7 +2,21 @@
   "id": "chronicle.issuespanel",
   "name": "Issues Panel",
   "description": "A navigable list of every checker finding, with an on-demand AI grammar pass.",
-  "version": "1.0.0",
+  "version": "2.0.0",
   "entry": "src/index.tsx",
-  "minAppVersion": "0.1.0"
+  "minAppVersion": "0.1.0",
+  "provides": [
+    "panel:issues"
+  ],
+  "requires": [],
+  "wants": [
+    "checker",
+    "host:gemini"
+  ],
+  "conflicts": [
+    "panel:issues"
+  ],
+  "replaces": [
+    "core:issues"
+  ]
 }
